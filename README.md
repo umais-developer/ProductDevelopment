@@ -1,67 +1,63 @@
 # ProductDevelopment
 
-This repository contains the Break Room Inventory & Request Management System (BRIMS) implementation along with the .agents skill suite used to guide scaffold/change/build workflows.
+This repository is a generic skill suite for orchestrating .NET 10 API + MVC/SPA workflows. It does not contain an application by default; it provides structured guidance, quality gates, and required artifacts for creating or modifying projects.
 
 ## Contents
 
-- breakroom-ims-prd.md: Product requirements document for BRIMS.
 - .agents/skills/: Skill suite for the .NET 10 API + MVC workflow.
 - .dotnet10/: Generated artifacts from skill execution and quality gates.
-- src/: Application source (API, Web host, Domain, Contracts, ApiClient).
+- .github/hooks/: Optional quality gate hooks.
 - sentinal file/: Sentinel marker used by skill verification hooks.
 
 ## Skills documentation
 
-If you are using the skill suite, start here:
+Start here for how the skill suite is organized and used:
 
 - .agents/skills/README.md
 
-## Quick context
+## How the skill suite is structured
 
-- The skill orchestrator routes tasks to architect/scaffold/change/build-run-test flows.
-- The BRIMS app is a .NET 10 API with a SPA host; SQLite is used for local dev.
-- Requirements are captured in breakroom-ims-prd.md.
+The suite is organized around an orchestrator and specialized subskills:
 
-## Setup and run
+- Orchestrator: routes the user to the right flow based on intent.
+- Architect: turns PRD or requirements into USER_STORIES.md and routes to next steps.
+- Scaffold: generates a new solution and runs required checks.
+- Change: implements a story or targeted updates with quality gates.
+- Build/Run/Test: execution-only flow with no code changes.
 
-Prereqs:
-
-- .NET SDK 10.x
-
-Build:
-
-```sh
-dotnet build Brims.slnx
-```
-
-Run the API (default: http://localhost:5143):
-
-```sh
-dotnet run --project src/Brims.Api
-```
-
-Run the Web host (default: http://localhost:5014):
-
-```sh
-dotnet run --project src/Brims.Web
-```
-
-In the SPA (Overview screen), set the API base to `http://localhost:5143` and sign in with a seeded dev user:
-
-- admin@brims.local
-- coordinator@brims.local
-- manager@brims.local
-- employee@brims.local
-
-Password: `Password123!`
-
-## Architecture overview
+## Skill architecture overview
 
 ```mermaid
 flowchart LR
-	Web[Brims.Web SPA Host] -->|HTTP| Api[Brims.Api]
-	Api --> Db[(SQLite dev DB)]
-	Api --> Contracts[Brims.Contracts]
-	Api --> Domain[Brims.Domain]
-	Web --> ApiClient[Brims.ApiClient]
+	Intent[User intent] --> Orchestrator
+	Orchestrator -->|PRD| Architect
+	Orchestrator -->|New app| Scaffold
+	Orchestrator -->|Change| Change
+	Orchestrator -->|Build/Test| BuildRunTest
+	Architect -->|Stories + route| Scaffold
+	Architect -->|Stories + route| Change
+	Scaffold --> Artifacts
+	Change --> Artifacts
+	BuildRunTest --> Artifacts
+	Artifacts[.dotnet10/ artifacts + sentinel]
 ```
+
+## Outputs and quality gates
+
+- The suite produces structured artifacts under .dotnet10/ (intent, quality, route, architecture reports).
+- The sentinel file is required for post-run verification hooks.
+- Each flow has staged steps and quality gates defined in its stage files.
+
+## Getting started (example flow)
+
+1. Start with the orchestrator skill.
+2. Provide your intent clearly (PRD, scaffold, change, or build/test).
+3. Follow the staged prompts; confirm assumptions when asked.
+4. Review the generated artifacts under .dotnet10/.
+
+Example prompts you can use:
+
+- "Here is a PRD. Please analyze and generate user stories."
+- "Scaffold a new .NET 10 API + MVC app named Foo." 
+- "Implement user story #3 from USER_STORIES.md."
+- "Build and run the solution."
