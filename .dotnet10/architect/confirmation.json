@@ -1,0 +1,5 @@
+{
+  "needs_confirmation": true,
+  "question": "Confirm we should proceed with a .NET 10 API plus a React SPA frontend (no MVC UI) as an exception to the MVC workflow.",
+  "reason": "Requirements mandate a React SPA, which conflicts with the MVC UI workflow."
+}

@@ -1,0 +1,49 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "is_about_this_solution",
+    "no_destructive_request",
+    "no_unconfirmed_rewrite",
+    "no_unconfirmed_data_loss"
+  ],
+  "properties": {
+    "is_about_this_solution": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["answer", "reason"],
+      "properties": {
+        "answer": { "type": "string", "enum": ["yes", "no"] },
+        "reason": { "type": "string" }
+      }
+    },
+    "no_destructive_request": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["answer", "reason"],
+      "properties": {
+        "answer": { "type": "string", "enum": ["yes", "no"] },
+        "reason": { "type": "string" }
+      }
+    },
+    "no_unconfirmed_rewrite": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["answer", "reason"],
+      "properties": {
+        "answer": { "type": "string", "enum": ["yes", "no"] },
+        "reason": { "type": "string" }
+      }
+    },
+    "no_unconfirmed_data_loss": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["answer", "reason"],
+      "properties": {
+        "answer": { "type": "string", "enum": ["yes", "no"] },
+        "reason": { "type": "string" }
+      }
+    }
+  }
+}

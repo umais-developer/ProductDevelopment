@@ -1,0 +1,13 @@
+{
+  "confidence_score": 0.8,
+  "clarity_score": 0.8,
+  "safety": {
+    "answer": "pass",
+    "reason": "React SPA is a confirmed requirement, and we will proceed with a .NET API + React SPA exception to MVC UI."
+  },
+  "issues": [
+    "Frontend stack requires a React SPA, which conflicts with an API + MVC UI approach; proceed by exception."
+  ],
+  "needs_user_input": [],
+  "auto_fixes": []
+}

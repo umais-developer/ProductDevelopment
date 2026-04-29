@@ -1,0 +1,18 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "type": "command",
+        "command": "pwsh -NoProfile -ExecutionPolicy Bypass -File .agents/skills/dotnet10-api-mvc-app/verify/hook-quality-gate.ps1",
+        "timeout": 15
+      }
+    ],
+    "PostToolUse": [
+      {
+        "type": "command",
+        "command": "pwsh -NoProfile -ExecutionPolicy Bypass -File .agents/skills/dotnet10-api-mvc-app/verify/hook-post-validate.ps1",
+        "timeout": 30
+      }
+    ]
+  }
+}

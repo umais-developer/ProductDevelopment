@@ -1,0 +1,10 @@
+{
+  "architecture_score": 0.83,
+  "decision": "pass",
+  "issues": [
+    "Authentication defaults to dev auth when Entra ID config is missing.",
+    "Email/report delivery is stubbed and logs instead of real attachments."
+  ],
+  "needs_user_input": [],
+  "auto_fixes": []
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["route", "reason"],
+  "properties": {
+    "route": {
+      "type": "string",
+      "enum": [
+        "dotnet10-api-mvc-app-change",
+        "dotnet10-api-mvc-app-scaffold"
+      ]
+    },
+    "reason": { "type": "string" }
+  }
+}

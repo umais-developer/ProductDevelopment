@@ -1,0 +1,20 @@
+{
+  "raw_request": "please create a end product web application using this requirement document prd @file:breakroom-ims-prd.md . I dont have a logo also use sql lite for the database also for authentication and authorization you can use basic tables in sqllite for dev environment and it can be switched to prod azure sql once ready for api you can just use jwt tokens",
+  "action": "architect",
+  "scope": "both",
+  "targets": [
+    "breakroom-ims-prd.md",
+    "SQLite dev database",
+    "Azure SQL prod readiness",
+    "JWT auth for API"
+  ],
+  "requires_confirmation": [],
+  "constraints": {
+    "use_existing_solution": false,
+    "requested_story": null
+  },
+  "ambiguities": [
+    "PRD specifies a React SPA, but this workflow targets an API + MVC solution; confirm if MVC UI is acceptable or if a separate React SPA is required.",
+    "UI theme direction and color preferences are not specified."
+  ]
+}

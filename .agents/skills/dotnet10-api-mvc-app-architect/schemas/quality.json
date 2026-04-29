@@ -1,0 +1,38 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "confidence_score",
+    "clarity_score",
+    "safety",
+    "issues",
+    "needs_user_input",
+    "auto_fixes"
+  ],
+  "properties": {
+    "confidence_score": { "type": "number", "minimum": 0, "maximum": 1 },
+    "clarity_score": { "type": "number", "minimum": 0, "maximum": 1 },
+    "safety": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["answer", "reason"],
+      "properties": {
+        "answer": { "type": "string", "enum": ["pass", "fail"] },
+        "reason": { "type": "string" }
+      }
+    },
+    "issues": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "needs_user_input": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "auto_fixes": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

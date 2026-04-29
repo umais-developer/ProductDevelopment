@@ -1,0 +1,46 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "raw_request",
+    "action",
+    "scope",
+    "targets",
+    "requires_confirmation",
+    "constraints",
+    "ambiguities"
+  ],
+  "properties": {
+    "raw_request": { "type": "string" },
+    "action": {
+      "type": "string",
+      "enum": ["build", "run", "test", "change", "scaffold", "rewrite", "architect", "unknown"]
+    },
+    "scope": {
+      "type": "string",
+      "enum": ["api", "web", "both", "unknown"]
+    },
+    "targets": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "requires_confirmation": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "constraints": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["use_existing_solution", "requested_story"],
+      "properties": {
+        "use_existing_solution": { "type": "boolean" },
+        "requested_story": { "type": ["string", "null"] }
+      }
+    },
+    "ambiguities": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

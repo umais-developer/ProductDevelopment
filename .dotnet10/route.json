@@ -1,0 +1,4 @@
+{
+  "route": "dotnet10-api-mvc-app-architect",
+  "reason": "Request provides a PRD and asks for full application creation, which requires architecture/user stories first."
+}

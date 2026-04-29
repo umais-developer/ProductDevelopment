@@ -1,0 +1,125 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "src-root",
+      "pass": true,
+      "details": "src directory present"
+    },
+    {
+      "name": "project-api",
+      "pass": true,
+      "details": "C:\\Projects\\ProductDevelopment\\src\\Brims.Api\\Brims.Api.csproj"
+    },
+    {
+      "name": "project-web",
+      "pass": true,
+      "details": "C:\\Projects\\ProductDevelopment\\src\\Brims.Web\\Brims.Web.csproj"
+    },
+    {
+      "name": "project-domain",
+      "pass": true,
+      "details": "C:\\Projects\\ProductDevelopment\\src\\Brims.Domain\\Brims.Domain.csproj"
+    },
+    {
+      "name": "project-contracts",
+      "pass": true,
+      "details": "C:\\Projects\\ProductDevelopment\\src\\Brims.Contracts\\Brims.Contracts.csproj"
+    },
+    {
+      "name": "project-apiclient",
+      "pass": true,
+      "details": "C:\\Projects\\ProductDevelopment\\src\\Brims.ApiClient\\Brims.ApiClient.csproj"
+    },
+    {
+      "name": "api-requires-Brims.Domain",
+      "pass": true,
+      "details": "refs: Brims.Domain, Brims.Contracts"
+    },
+    {
+      "name": "api-requires-Brims.Contracts",
+      "pass": true,
+      "details": "refs: Brims.Domain, Brims.Contracts"
+    },
+    {
+      "name": "api-disallow-Brims.Web",
+      "pass": true,
+      "details": "refs: Brims.Domain, Brims.Contracts"
+    },
+    {
+      "name": "web-requires-Brims.ApiClient",
+      "pass": true,
+      "details": "refs: Brims.Contracts, Brims.ApiClient"
+    },
+    {
+      "name": "web-requires-Brims.Contracts",
+      "pass": true,
+      "details": "refs: Brims.Contracts, Brims.ApiClient"
+    },
+    {
+      "name": "web-disallow-Brims.Api",
+      "pass": true,
+      "details": "refs: Brims.Contracts, Brims.ApiClient"
+    },
+    {
+      "name": "apiclient-requires-Brims.Contracts",
+      "pass": true,
+      "details": "refs: Brims.Contracts"
+    },
+    {
+      "name": "apiclient-disallow-Brims.Api",
+      "pass": true,
+      "details": "refs: Brims.Contracts"
+    },
+    {
+      "name": "apiclient-disallow-Brims.Web",
+      "pass": true,
+      "details": "refs: Brims.Contracts"
+    },
+    {
+      "name": "apiclient-disallow-Brims.Domain",
+      "pass": true,
+      "details": "refs: Brims.Contracts"
+    },
+    {
+      "name": "domain-disallow-Brims.Api",
+      "pass": true,
+      "details": "refs: "
+    },
+    {
+      "name": "domain-disallow-Brims.Web",
+      "pass": true,
+      "details": "refs: "
+    },
+    {
+      "name": "domain-disallow-Brims.ApiClient",
+      "pass": true,
+      "details": "refs: "
+    },
+    {
+      "name": "domain-disallow-Brims.Contracts",
+      "pass": true,
+      "details": "refs: "
+    },
+    {
+      "name": "contracts-disallow-Brims.Api",
+      "pass": true,
+      "details": "refs: "
+    },
+    {
+      "name": "contracts-disallow-Brims.Web",
+      "pass": true,
+      "details": "refs: "
+    },
+    {
+      "name": "contracts-disallow-Brims.ApiClient",
+      "pass": true,
+      "details": "refs: "
+    },
+    {
+      "name": "contracts-disallow-Brims.Domain",
+      "pass": true,
+      "details": "refs: "
+    }
+  ]
+}

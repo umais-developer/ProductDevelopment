@@ -1,0 +1,18 @@
+{
+  "confidence_score": 0.74,
+  "clarity_score": 0.71,
+  "safety": {
+    "answer": "pass",
+    "reason": "Request is non-destructive and focuses on new application creation from a PRD."
+  },
+  "issues": [
+    "PRD requires a React SPA, but this workflow targets an API + MVC UI, creating a potential mismatch.",
+    "UI theme direction and color preferences are unspecified.",
+    "No logo is available, so branding guidance is limited."
+  ],
+  "needs_user_input": [
+    "Do you want the UI implemented as MVC (to match this workflow) or should we plan for a separate React SPA as the PRD states?",
+    "Any preferred visual theme or color direction for the UI (e.g., light, warm, corporate)?"
+  ],
+  "auto_fixes": []
+}

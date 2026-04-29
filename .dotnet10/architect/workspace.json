@@ -1,0 +1,12 @@
+{
+  "found_projects": [],
+  "has_solution": false,
+  "missing_projects": [
+    "*Api",
+    "*Web",
+    "*Domain",
+    "*Contracts",
+    "*ApiClient"
+  ],
+  "has_src": false
+}

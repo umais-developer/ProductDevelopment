@@ -1,0 +1,28 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "architecture_score",
+    "decision",
+    "issues",
+    "needs_user_input",
+    "auto_fixes"
+  ],
+  "properties": {
+    "architecture_score": { "type": "number", "minimum": 0, "maximum": 1 },
+    "decision": { "type": "string", "enum": ["pass", "fail"] },
+    "issues": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "needs_user_input": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "auto_fixes": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

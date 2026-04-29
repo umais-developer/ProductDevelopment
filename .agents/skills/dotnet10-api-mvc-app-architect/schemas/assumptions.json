@@ -1,0 +1,20 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["assumptions", "implied_decisions", "questions"],
+  "properties": {
+    "assumptions": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "implied_decisions": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "questions": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

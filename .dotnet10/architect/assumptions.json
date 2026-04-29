@@ -1,0 +1,13 @@
+{
+  "assumptions": [
+    "React SPA will be developed as a separate frontend consuming the .NET API.",
+    "Mocks/stubs with test data and credentials are sufficient for notification and voting integrations in v1.",
+    "No integration rate limits are required in v1; make configurable later."
+  ],
+  "implied_decisions": [
+    "Proceed with a React SPA exception to MVC UI.",
+    "Use SQLite for development and plan for Azure SQL in production.",
+    "Use JWT tokens for API authentication and authorization."
+  ],
+  "questions": []
+}

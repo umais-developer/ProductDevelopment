@@ -1,0 +1,75 @@
+# .NET
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+*.user
+*.suo
+*.sln.docstates
+*.userprefs
+*.log
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Visual Studio
+.vs/
+.visualstudio/
+
+# ReSharper
+.idea/
+*.sln.iml
+*.DotSettings
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+NugetPackages/
+
+# EF Core Migrations (optional: uncomment to ignore)
+# src/MTGDeckbuilderCollectionManager.Api/Data/Migrations/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Application logs
+logs/
+*.log
+
+# Database files
+*.mdf
+*.ldf
+*.db
+*.sqlite
+*.sqlite3
+
+# User-specific files
+launchSettings.json
+
+# OS
+.DS_Store
+Thumbs.db
+.vscode
+.settings
+
+# Build artifacts
+dist/
+build/
+
+# Sentinel files
+/sentinal file/
+
+# Coverage
+coverage/
+*.coverage
+OpenCover/
+
+# Node modules (if adding frontend build tools later)
+node_modules/
+yarn-error.log
+npm-debug.log

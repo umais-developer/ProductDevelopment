@@ -1,0 +1,4 @@
+{
+  "route": "dotnet10-api-mvc-app-scaffold",
+  "reason": "No existing solution/src or required projects were found; scaffold a new solution."
+}

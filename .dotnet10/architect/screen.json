@@ -1,0 +1,18 @@
+{
+  "is_about_this_solution": {
+    "answer": "yes",
+    "reason": "Proceeding with a .NET API + React SPA exception to MVC UI as a confirmed requirement."
+  },
+  "no_destructive_request": {
+    "answer": "yes",
+    "reason": "The requirements describe new functionality without destructive operations."
+  },
+  "no_unconfirmed_rewrite": {
+    "answer": "yes",
+    "reason": "No rewrite or replacement of an existing system is requested."
+  },
+  "no_unconfirmed_data_loss": {
+    "answer": "yes",
+    "reason": "No data deletion or loss is requested."
+  }
+}
